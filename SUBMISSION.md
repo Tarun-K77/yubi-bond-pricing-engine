@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/Tarun-K77/yubi-bond-pricing-engine
 
-**Target Commit Hash:** _pending first push_
+**Target Commit Hash:** 644a8eece8b9191958a04656e21958d8b0194840
 
 ## 1. Problem Definition
 Turn term sheets and noisy market data into exact, reproducible prices, yields and risk. One wrong day-count or stub rule misprices every trade. The engine also models how investor demand responds to price, to recommend offer levels.
