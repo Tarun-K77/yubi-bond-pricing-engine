@@ -1,0 +1,17 @@
+{
+  "ref_date": "2026-12-04",
+  "frequency": 2,
+  "par_yields": [
+    {"tenor": 0.25, "yield": 0.0565},
+    {"tenor": 0.5,  "yield": 0.0578},
+    {"tenor": 1,    "yield": 0.0592},
+    {"tenor": 2,    "yield": 0.0610},
+    {"tenor": 3,    "yield": 0.0624},
+    {"tenor": 5,    "yield": 0.0648},
+    {"tenor": 7,    "yield": 0.0662},
+    {"tenor": 10,   "yield": 0.0671},
+    {"tenor": 15,   "yield": 0.0690},
+    {"tenor": 20,   "yield": 0.0702},
+    {"tenor": 30,   "yield": 0.0715}
+  ]
+}
